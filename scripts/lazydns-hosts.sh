@@ -8,4 +8,5 @@ ING=(
   argocd.dreadwrym.my.id
   multica.dreadwrym.my.id
   api.multica.dreadwrym.my.id
+  opencode.dreadwrym.my.id
 )
