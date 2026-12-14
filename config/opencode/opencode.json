@@ -183,6 +183,28 @@
             "output": 128000
           }
         },
+        "gpt-6.3-astra": {
+          "name": "GPT 6.3 Astra (Combo)",
+          "modelID": "gpt-6.3-astra",
+          "capabilities": {
+            "tools": true,
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ],
+            "reasoning": {
+              "supported": true,
+              "toggle": true
+            }
+          },
+          "limit": {
+            "context": 1050000,
+            "output": 128000
+          }
+        },
         "gemini-4-hydrogen": {
           "name": "Gemini 4 Hydrogen (Combo)",
           "modelID": "gemini-4-hydrogen",
