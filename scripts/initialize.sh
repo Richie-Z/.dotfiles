@@ -14,6 +14,7 @@ SKIP_LIST=('refind') # not linkable, ESP deploy via scripts/deploy-refind.sh
 REQUIREMENTS=(
   'Moonlight Game Streaming Project:moonlight|/Applications/Moonlight.app:'
   'btop:btop:'
+  'dconf:dconf:linux'
   'dolphin:dolphin:linux'
   'fastfetch:fastfetch:'
   'gtk:gtk-launch|gtk4-launch:'
