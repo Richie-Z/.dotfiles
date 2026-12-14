@@ -55,7 +55,7 @@ hl.window_rule({
 	},
 	float = true,
 	center = true,
-	size = "860 930",
+	size = "860 830",
 })
 
 hl.layer_rule({
