@@ -47,6 +47,16 @@ hl.window_rule({
 	center = true,
 })
 
+hl.window_rule({
+	name = "Little Zen",
+	match = {
+		class = "^(zen)$",
+		initial_title = "^(Little Zen)$",
+	},
+	float = true,
+	center = true,
+})
+
 hl.layer_rule({
 	name = "mako-blur",
 	match = {
